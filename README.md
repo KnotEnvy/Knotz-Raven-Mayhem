@@ -1,6 +1,6 @@
 # Knotz Raven Mayhem
 
-Knotz Raven Mayhem is now a Phaser + TypeScript + Vite arcade shooter built from the original raven click-target prototype. The release-track version keeps the raven hunter fantasy and expands it into a 1990s cabinet-style run game with a proper attract screen, armory, staged waves, bosses, bonus rounds, unlocks, persistent local progression, and a polished star-grade loop.
+A cabinet-style raven shooter from Hacktivate Nation Studios, built in Phaser and TypeScript. Chain combos, earn stars, and spend your run rewards on armory upgrades. This grew out of an early click-target prototype.
 
 ## Current Game Loop
 
@@ -94,3 +94,7 @@ The Vite config uses `base: './'`, so `dist/` can be deployed as static GitHub P
 ## Asset Direction
 
 The original `raven.png`, `boom.png`, `boom.wav`, and `boom.mp3` are copied into `public/assets/` and used as the seed visual/audio set. Every other visual is generated from code at load time (`src/game/fx/`), and all music and SFX are synthesized. Display type uses the bundled SIL OFL fonts Bungee and Chakra Petch; their licenses ship in `public/licenses/`. The release shell also includes generated favicon/app-icon files and `public/social-preview.png` for link sharing. The current release candidate adds procedural stage set dressing in Phaser, cabinet-style HUD framing in CSS, stage-aware procedural music, and dedicated procedural event SFX. Future production asset work should add normalized sprite sheets, dedicated boss art, richer UI cabinet art, and optional recorded sound/music through the manifest/data layer instead of hardcoding filenames in scenes.
+
+---
+
+**Hacktivate Nation Studios** · [Games & devlogs](https://hacktivatenation.itch.io/) · [YouTube](https://www.youtube.com/@hacktivatenation) · [Build updates on X](https://x.com/Hacktivate16708)
