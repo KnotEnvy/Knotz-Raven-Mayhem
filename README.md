@@ -1,6 +1,20 @@
 # Knotz Raven Mayhem
 
-A cabinet-style raven shooter from Hacktivate Nation Studios, built in Phaser and TypeScript. Chain combos, earn stars, and spend your run rewards on armory upgrades. This grew out of an early click-target prototype.
+**Clear the flock. Chain the combo. Take on the Raven King.**
+
+A free cabinet-style arcade shooter from Hacktivate Nation Studios. Earn stars and coins, unlock weapons and equipment, then chase a better grade on your next run. Play with a mouse or touch input right in your browser.
+
+[**▶ Play Raven Mayhem free**](https://knotenvy.github.io/Knotz-Raven-Mayhem/) · [More studio games](https://hacktivatenation.itch.io/) · [YouTube](https://www.youtube.com/@hacktivatenation) · [X](https://x.com/Hacktivate16708)
+
+[![Knotz Raven Mayhem official game cover: nine stages, boss fights, S-ranks and Jackpot Alley](public/social-preview.png)](https://knotenvy.github.io/Knotz-Raven-Mayhem/)
+
+| Stages | Loadout | Progression |
+| :--- | :--- | :--- |
+| 9 themed stages, a bonus round and boss encounters | 4 guns, 4 Assist Chips and 6 powerups | Stars, run grades, coins and permanent armory upgrades |
+
+Runs and records are saved locally in the browser. No account required.
+
+Built in Phaser and TypeScript, Raven Mayhem grew out of an early click-target prototype. Developer documentation follows.
 
 ## Current Game Loop
 
